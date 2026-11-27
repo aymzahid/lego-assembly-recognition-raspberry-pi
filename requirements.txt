@@ -1,0 +1,7 @@
+numpy
+pandas
+opencv-python
+scikit-learn
+joblib
+matplotlib
+# picamera2 + libcamera: on the Pi via  sudo apt install python3-picamera2

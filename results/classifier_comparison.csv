@@ -1,0 +1,5 @@
+Classifier,Accuracy_percent,Accuracy_std,Macro_F1_percent,Macro_F1_std
+MLP,100.0,0.0,100.0,0.0
+Baseline,20.0,0.0,6.666666666666667,0.0
+kNN,100.0,0.0,100.0,0.0
+Random Forest,100.0,0.0,100.0,0.0
